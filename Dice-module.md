@@ -8,7 +8,8 @@
 
 A d(somenumber) (such as `:d6`, `:d8`, `:d10`, etc) method call returns a Die object with the specified number of sides and a random value in the range `1..sides`
 
-For example: 
+For example:
+
 ```ruby
 AdventurerFactory::Dice.d20
  => #<AdventurerFactory::Die:0x007fd8a0060808 @sides=20, @value=3>
@@ -25,6 +26,7 @@ AdventurerFactory::Dice.d100
 `AdventurerFactory::Die`
 
 Respond to some plain `Fixnum` operations you might expect such as greater than, less than:
+
 ```ruby
 2.4.2 :001 > require 'adventurer_factory/dice'
  => true 
@@ -37,6 +39,7 @@ Respond to some plain `Fixnum` operations you might expect such as greater than,
 ```
 
 As well as providing a method to simply get the value:
+
 ```ruby
 die.value
  => 6 
@@ -52,7 +55,6 @@ This returns an array of dice objects of the length you specify.
 To get 3 10-sided dice for example:
 
 ```ruby
-
 AdventurerFactory::Dice.bulk(3, :d10)
 ..d10:2..d10:2..d10:3 => [#<AdventurerFactory::Die:0x007fa9fc8cc320 @sides=10, @value=2>, #<AdventurerFactory::Die:0x007fa9fc8cc1e0 @sides=10, @value=2>, #<AdventurerFactory::Die:0x007fa9fc8cc0c8 @sides=10, @value=3>] 
 ```
@@ -64,9 +66,11 @@ Bulk operations are also used under the hood by the `.advantange` and `.disadvan
 ## Advantage, disadvantage
 
 `AdventurerFactory::Dice.advantage`
+
 `AdventurerFactory::Dice.disadvantage`
 
 Roll 2 `:d20`, get the higher one:
+
 ```ruby
 AdventurerFactory::Dice.advantage
  => #<AdventurerFactory::Die:0x007fd703853630 @sides=20, @value=19> 
@@ -80,6 +84,7 @@ AdventurerFactory::Dice.disadvantage
 ```
 
 Advantage or disadvantage takes an optional symbol as an argument to generate dice with different numbers of sides:
+
 ```ruby
 AdventurerFactory::Dice.advantage(:d10)
  => #<AdventurerFactory::Die:0x007fd70404d4d0 @sides=10, @value=7> 
