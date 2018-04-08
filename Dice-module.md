@@ -1,6 +1,9 @@
 # Dice module
 
+`AdventurerFactory::Dice`
+
 ## Simple dice methods
+
 `AdventurerFactory::Dice` exposes methods to roll one or more die of any number of sides.
 
 A d(somenumber) (such as `:d6`, `:d8`, `:d10`, etc) method call returns a Die object with the specified number of sides and a random value in the range `1..sides`
@@ -18,6 +21,8 @@ AdventurerFactory::Dice.d100
 ```
 
 ## Die objects
+
+`AdventurerFactory::Die`
 
 Respond to some plain `Fixnum` operations you might expect such as greater than, less than:
 ```ruby
@@ -39,6 +44,8 @@ die.value
 
 ## Bulk operations
 
+`AdventurerFactory::Dice.bulk`
+
 Get a bunch of dice rolls of the same type all at once with AdventurerFactory::Dice.bulk
 
 This returns an array of dice objects of the length you specify.
@@ -55,6 +62,9 @@ For the moment, a summary of the dice goes to `stderr` just showing type and val
 Bulk operations are also used under the hood by the `.advantange` and `.disadvantage` module methods:
 
 ## Advantage, disadvantage
+
+`AdventurerFactory::Dice.advantage`
+`AdventurerFactory::Dice.disadvantage`
 
 Roll 2 `:d20`, get the higher one:
 ```ruby
