@@ -24,3 +24,5 @@ rolls 2 dice and returns the higher one
 `/dice/d20/disadvantage`
 
 rolls 2 dice and returns the lower one
+
+[Starting the server](https://github.com/micahlagrange/adventurer-factory/wiki/Starting-the-rack-server-with-rake)
