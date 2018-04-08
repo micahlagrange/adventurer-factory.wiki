@@ -1,8 +1,8 @@
 Welcome to the adventurer-factory wiki!
 
-Starting the rack server with rake
+[Starting the server](https://github.com/micahlagrange/adventurer-factory/wiki/Starting-the-rack-server-with-rake)
 
-Api
+[Api](https://github.com/micahlagrange/adventurer-factory/wiki/Api)
 
 Code library
 
