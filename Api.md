@@ -1,6 +1,6 @@
 # Using the Api
 
-Once you've started the server it will respond to the following paths:
+Once you've [started the server](https://github.com/micahlagrange/adventurer-factory/wiki/Starting-the-rack-server-with-rake) it will respond to the following paths:
 
 `/dice/d20`
 
@@ -25,4 +25,3 @@ rolls 2 dice and returns the higher one
 
 rolls 2 dice and returns the lower one
 
-[Starting the server](https://github.com/micahlagrange/adventurer-factory/wiki/Starting-the-rack-server-with-rake)
