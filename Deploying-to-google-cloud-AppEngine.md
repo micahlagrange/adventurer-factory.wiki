@@ -22,7 +22,7 @@ Do you want to continue (Y/n)?  y
 ... 10 minutes later ...
 
 ```
-latest: digest: sha256:4983c52f140a22856623b090fa3b905bd57548681be7484b5c89a761caea43a6 size: 2206
+latest: digest: sha256:49c89a764bc89a766623fb098681bc89a769a76fa3b4aec89a76 size: 206
 DONE
 
 Updating service [default] (this may take several minutes)...⠶
