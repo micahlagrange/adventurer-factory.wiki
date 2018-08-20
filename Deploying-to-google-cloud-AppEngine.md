@@ -18,3 +18,5 @@ target url:      [https://{your-project-thing}.appspot.com]
 
 Do you want to continue (Y/n)?  y
 ```
+
+Port should be 8080, see [this commit](https://github.com/micahlagrange/adventurer-factory/commit/d2542bb875266dca5d406365fac7e1b993c2dafe)
