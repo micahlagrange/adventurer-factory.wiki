@@ -25,7 +25,7 @@ AdventurerFactory::Dice.d100
 
 `AdventurerFactory::Die`
 
-Respond to some plain `Fixnum` operations you might expect such as greater than, less than:
+Respond to some plain `Integer` operations you might expect such as greater than, less than:
 
 ```ruby
 2.4.2 :001 > require 'adventurer_factory/dice'
