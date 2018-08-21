@@ -17,6 +17,8 @@ automatic_scaling:
     target_utilization: 0.5
 ```
 
+Deploy it to the cloud
+
 ```
 $ gcloud app deploy app.yml
 Services to deploy:
